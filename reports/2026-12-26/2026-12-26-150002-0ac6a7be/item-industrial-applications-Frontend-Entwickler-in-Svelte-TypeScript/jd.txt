@@ -1,0 +1,38 @@
+Company: item – industrial applications
+Title: Frontend Entwickler:in – Svelte / TypeScript
+URL: https://www.linkedin.com/jobs/view/4437412581/
+
+---
+
+item Industrietechnik GmbH
+Solingen
+Präsenz / Mobil
+Die item Industrietechnik GmbH ist der Pionier im Bereich Systembaukästen für industrielle Anwendungen und weltweiter Partner der Fertigungsindustrie. Sie hat ihren Hauptsitz in Solingen und ist mit Tochterfirmen international vertreten. Mit Know-how und Leidenschaft entwickeln rund 1.100 Mitarbeitende weltweit innovative Lösungen und Dienstleistungen. Das Produktportfolio umfasst mehr als 4.500 hochwertige Komponenten zur Konstruktion von Maschinengestellen, Arbeitsplätzen, Automationslösungen und Lean Production Anwendungen.
+Möchtest Du moderne Web-Frontends entwickeln, die wirklich genutzt werden? Werde Teil unseres Teams als Frontend Entwickler (m/w/d) und gestalte unsere digitalen Plattformen aktiv mit!
+Deine Aufgaben
+Mit Svelte, TypeScript, Headless- und SPA-Ansätzen gestaltest Du moderne Frontends für unsere E-Commerce- und Content-Plattformen und setzt dabei auf serverseitig gerenderte Twig-Templates im Pimcore-/Symfony-Umfeld.
+Du setzt UI-Komponenten, Produkt-, Katalog- und Commerce-Funktionen auf Basis bestehender Design- und Systemarchitekturen um und sorgst für eine optimale Benutzerführung entlang der Customer Journey.
+Bei der Integration von REST- und GraphQL-APIs in unsere Frontend-Anwendungen stellst Du eine zuverlässige Datenverarbeitung sicher.
+Mit der Entwicklung performanter, wartbarer und skalierbarer Frontend‑Architekturen gestaltest Du aktiv unsere technische Zukunft mit.
+Dabei stellst Du die Codequalität, Performance und Wartbarkeit im Frontend sicher und entwickelst unsere Standards kontinuierlich weiter.
+Du arbeitest eng mit der Backend-Entwicklung und weiteren Schnittstellen zusammen und bringst Dich aktiv in technische Abstimmungen und die Weiterentwicklung unserer Anwendungen ein.
+Dein Profil
+Du verfügst über mehrjährige Erfahrung in der Frontend-Webentwicklung und bringst sehr gute Kenntnisse in JavaScript und TypeScript mit.
+Idealerweise hast Du bereits mit modernen Frameworks wie Svelte gearbeitet und kannst Deine Erfahrung gezielt einbringen.
+Der Umgang mit APIs, insbesondere REST und GraphQL, ist Dir vertraut und Du hast ein gutes Verständnis für moderne Frontend-Architekturen sowie Build- und Tooling-Strukturen.
+Erfahrungen mit Twig, serverseitigem Templating oder vergleichbaren Technologien sind von Vorteil.
+Kenntnisse im Umgang mit Pimcore, Content-Management-Systemen oder E-Commerce-Plattformen sowie Erfahrungen im E-Commerce-Umfeld sind wünschenswert.
+Unser Angebot
+Es erwarten Dich spannende Projekte im Bereich moderner Web-Frontends und digitaler Plattformlösungen, bei denen Du performante und skalierbare Benutzeroberflächen sowie die Integration von APIs aktiv mitgestaltest.
+Dank Gleitzeit kannst Du Deinen Arbeitstag flexibel innerhalb des Rahmens gestalten; zusätzlich hast Du die Möglichkeit, mobiles Arbeiten in Abstimmung mit Deinem Vorgesetzten zu nutzen.
+Klare Prozesse geben Dir Orientierung und Sicherheit, während Du Deinen Gestaltungsspielraum nutzt, um Ideen aktiv einzubringen und gemeinsam mit dem Team in einem agilen Arbeitsumfeld zu wachsen.
+Über unser Employee Assistance Program (EAP) kannst Du und Deine Familie jederzeit anonym und vertraulich Beratung zu persönlichen oder beruflichen Anliegen in Anspruch nehmen.
+Wir bieten Dir zudem einen Zuschuss für Dein item JobTicket zur Nutzung öffentlicher Verkehrsmittel an.
+Wenn Du mit Deinem E-Auto kommen möchtest, stehen Dir auf unserem Firmenparkplatz ausreichend Ladesäulen zur Nutzung zur Verfügung.
+Außerdem ermöglichen wir Dir, über die Angebotsplattform corporate benefits, von Einkaufsvorteilen bei einer Vielzahl namhafter Anbieter zu profitieren.
+Deine Bewerbung
+Dann bewirb Dich jetzt online mit Deinen aussagefähigen Bewerbungsunterlagen, unter Nennung Deiner Gehaltsvorstellung sowie des frühestmöglichen Eintrittstermins, über www.item24-karriere.de. Die diskrete Behandlung Deiner Unterlagen sichern wir Dir zu.
+item Industrietechnik GmbH | Katharina Lausmann
+Friedenstr. 107-109 | 42699 Solingen
+Telefon 0212 65 80 0
+www.item24-karriere.de | www.item24.com

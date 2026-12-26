@@ -1,0 +1,18 @@
+{
+  "language": "en",
+  "jd_language": "English",
+  "company": "Materna",
+  "role": "Angular Frontend Developer / Senior Developer (f/m/x)",
+  "company_city": "Frankfurt am Main, Germany",
+  "core_tech": "Angular, TypeScript, GraphQL, Playwright, WCAG",
+  "source": "LinkedIn",
+  "contact_name": "Anne-Kathrin Buchloh",
+  "company_work_area": "digital platforms for companies and public administrations",
+  "engineering_challenge": "building accessible Angular frontends for large public-sector and enterprise platforms",
+  "jd_requirements": [
+    "developing accessible Angular web applications with TypeScript and WCAG standards",
+    "connecting frontend applications to backend services and GraphQL APIs"
+  ],
+  "jd_file": "jd.txt",
+  "gap": "JD asks for several years of frontend experience including technical leadership for the Senior role, strong Angular and TypeScript, WCAG accessibility, CSP/anti-CSRF security, and English C1+; config/CV show React 8y, TypeScript 7y, JavaScript 9y, Angular 2y and English B2, with no explicit WCAG, GraphQL or CSP experience facts."
+}

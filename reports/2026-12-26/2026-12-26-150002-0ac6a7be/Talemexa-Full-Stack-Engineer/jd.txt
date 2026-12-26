@@ -1,0 +1,29 @@
+Company: Talemexa
+Title: Full Stack Engineer
+URL: https://www.linkedin.com/jobs/view/4505282309/
+
+---
+
+About The Company
+Haufe Group SE operates smartsteuer.de, an online tax declaration product known for a simple and innovative user experience. The position is based in Hannover within a dynamic team that values clarity, usability and a positive working atmosphere.
+About The Role
+We are hiring a Full-Stack Software Engineer (d/m/w) to join the smartsteuer team in Hannover as soon as possible in a full-time capacity. In this role you will take responsibility for evolving the core product used by hundreds of thousands of customers each year. You will work in an agile, self-organized team across the full stack: backend (Java/Kotlin with Spring Boot) and frontend (React), from database to user interface. JobID: REF572O.
+Qualifications
+Multiple years of professional experience in full-stack software development, ideally with Java or Kotlin and Spring Boot on the backend and React on the frontend.
+Experience working with long-lived, grown codebases that are not always perfectly documented.
+Familiarity with MCP-Server integration (having connected or built an MCP-Server) and understanding of its underlying concepts and protocols.
+Practical experience using modern development tools, including agentic/AI-assisted coding and analysis tools.
+Ability to build internal helper tools and automation to support the team’s workflow.
+Very good German language skills (minimum C1).
+Responsibilities
+Take ownership for the ongoing development and improvement of the core smartsteuer product across backend and frontend.
+Navigate and work productively within an existing, multi-year codebase; assess solution approaches and realistically estimate effort and risks.
+Maintain and improve code health: clean up code, increase test coverage and progressively reduce technical debt without disrupting operations.
+Apply and promote modern tooling—ranging from code agents to AI-supported analysis and test generation—to increase team productivity.
+Collaborate closely with product managers and domain experts; domain-specific prior tax knowledge is not required.
+Independently develop supporting tools that help the team and automate routine work.
+Use your individual learning budget and opportunities for continuous professional development.
+Benefits
+The company offers hybrid work with a fixed in-office day on Wednesdays in Hannover (ideal candidates live in or near Hannover), an individual training budget of €1,500 and access to the Haufe Learning Experience, flexible working hours with trust-based time, the option to work temporarily from abroad, onboarding program (onboarding app, Welcome Days, Welcome Buddy), hardware choice (macOS or Windows), complimentary coffee and tea, subsidized staff canteens and campus facilities, pension arrangements and a value credit model for sabbatical/early retirement, and health & community services such as Epassi, health portal, checks and sports offerings.
+Equal Opportunity
+Haufe Group SE welcomes applications from all qualified candidates and seeks individuals who fit the team; equal opportunity is offered in recruiting decisions.

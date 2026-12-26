@@ -1,0 +1,30 @@
+Company: Milwaukee Tool EMEA
+Title: Working Student Product Management — Full-Stack Developer (m/f/d) Milwaukee®
+URL: https://www.linkedin.com/jobs/view/4498153682/
+
+---
+
+Techtronic Industries (TTI) is a world leader in cordless technology spanning power tools, accessories, hand tools, outdoor power equipment, as well as floorcare & cleaning products. Our focus is on end-users that range from professionals in the industrial, construction and infrastructure sectors to DIYers in home improvement, repair, and maintenance. TTI’s powerful brand portfolio includes MILWAUKEE®, RYOBI®, AEG® - recognized worldwide for their deep heritage and innovative product platforms of superior quality.
+The company maintains a global manufacturing and product development footprint, with record world-wide sales of approximately US$15.2 billion and around 50,000 employees in 2026. Hiring exceptional people is a top focus at TTI. This drives a high-performance culture across all levels of our organization and helps to achieve our vision of being number one in the industries we serve. Our unique high-speed decision-making process supports our acute focus on developing superior products and meeting high customer expectations. We view our winning culture as a competitive advantage that powers our growth.
+Responsibilities:
+As a Working Student (m/f/d) on the ONE-KEY EMEA Milwaukee® Digital Product team, you will work across the full stack on digital initiatives that directly impact how Milwaukee® Tool operates.
+You will have real ownership of your project, from design and development through testing and maintenance. You will:
+Connect the ONE-KEY Warehouse account to EMEA Job Site Solutions demo accounts via APIs to enable real-time NPD sample tracking
+Ensure all solutions meet regional audit and compliance requirements
+Contribute to the expansion of web interfaces, internal tools, and platform improvements across the ONE-KEY ecosystem
+Collaborate closely with the EMEA digital product manager
+Work with a peer developer on a shared codebase, taking joint accountability for delivered featuresd codebase, taking joint accountability for delivered features
+Requirements:
+Currently pursuing a degree in Computer Science, Software Engineering, Information Systems or a related field
+Competence to read an OpenAPI/Swagger specification, write requests, parse responses and handle errors
+Knowledge of Python and/or JavaScript/Node.js
+Basic understanding of Auth0 2.0 and API authentication flows
+Front-end foundations: HTML, CSS and at least one modern framework (React preferred)
+Know-how and experience with Git, including branching, pull requests and code reviews
+Good command of the English language
+Ideally experience with API testing tools and monitoring/observability tooling
+Profound experience with IoT platforms, connected device ecosystems or field asset management is a plus
+#Milwaukee-EMEA
+#TTI-EMEA
+At TTI, we are committed to being an equal opportunity employer. We believe in creating a supportive environment where everyone can thrive and grow. If you're looking to join a forward-thinking company that values collaboration, innovation, and impact — we’d love to hear from you. Apply now and be part of something exciting!
+Visit https://www.ttigroup.com to find out more about us

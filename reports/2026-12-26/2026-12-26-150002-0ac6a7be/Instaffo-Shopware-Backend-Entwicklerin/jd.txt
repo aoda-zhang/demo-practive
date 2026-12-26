@@ -1,0 +1,47 @@
+Company: Instaffo
+Title: Shopware Backend Entwickler*in (m/w/d)
+URL: https://www.linkedin.com/jobs/view/4204754597/
+
+---
+
+Du bist interessiert an der Stelle als Shopware Backend Entwickler*in (m/w/d) bei AGIQON GmbH?
+Auf Instaffo kannst du dich für diesen und weitere Jobs ohne großen Aufwand bewerben. Erstelle dein Profil in unter 2 Minuten und starte den Bewerbungsprozess mit nur wenigen Klicks.
+Anforderungen
+Bitte beachte, dass für diese Stelle eine Arbeitserlaubnis für Deutschland erforderlich ist.
+Sprache: Deutsch - Konversationssicher (B1-B2)
+Muss:
+Du hast Lust auf Webentwicklung und objektorientierte Programmierung mit PHP und Frameworks wie Symfony, kennst aber auch JavaScript
+Du hast Erfahrungen mit Shopware und der Entwicklung von Plugins für das Backend
+Du hast fortgeschrittene Kenntnisse im Umgang mit MySQL-Datenbanken
+Du hast Erfahrung mit Debugging (Xdebug) und Unit-Testing (PHPUnit)
+Ein ausgeprägtes Qualitätsbewusstsein und eigenverantwortliches sowie kunden- und lösungsorientiertes Arbeiten sind genau Dein Ding
+Du arbeitest gerne im Team und bist kommunikativ
+Plus:
+Shopware-Zertifizierungen
+Tätigkeiten
+Du übernimmst eine wichtige Verantwortung bei E-Commerce-Projekten durch die Umsetzung von modularen und wiederverwendbaren E-Commerce Funktionen und Backend-Modulen für Shopware 6
+Du hilfst dabei, E-Commerce Plattformen von morgen zu konzipieren (Architektur, Techniken, Datendesign, Tools)
+Du suchst nach Lösungen, beschreibst diese in Anforderungsspezifikationen und fokussierst auf deren Umsetzung auf Basis von PHP (inkl. Symfony)
+Du setzt Schnittstellenanbindungen zu anderen Systemen um (ERP, Warenwirtschaft und andere)
+Du unterstützt durch technische Aufwandskalkulationen
+Du bewertest und planst neue und moderne Webtechnologien und Frameworks ein
+Du hilfst bei der Weiterentwicklung unserer agilen Entwicklungsprozesse
+Team
+Wir sind ein dynamisches und wertschätzendes Team aus vielen Nationen und lieben es, komplexe E-Commerce Projekte umzusetzen und unsere Kunden kontinuierlich weiterzuentwicklen. Unser Team besteht aus Teamleitern, Projekt & Account Managern, E-Commerce Consultants sowie Frontend- und Backend-Entwicklern.
+Darauf kannst Du Dich freuen
+Eine unbefristete Festanstellung in Vollzeit
+Ein strukturiertes Onboarding, damit Du unsere Systeme, Kunden und Prozesse kennenlernst und Dich schnell darin zurechtfindest
+Ein klimatisiertes und modernes Büro mit verschiedenen Arbeitszonen
+Wir stellen Dir ein Premium-Smartphone zur privaten Nutzung zur Verfügung
+Wir beteiligen uns an Deinen Kinderbetreuungskosten
+Wir fördern Deine fachliche und persönliche Entwicklung mit internen und externen Fortbildungen. Diese besprechen wir nicht nur in Feedback- und langfristigen Entwicklungsgesprächen, sondern auch gerne individuell bei einem Kaffee in unserer schönen Büroküche
+Wir unterstützen Dich bei der Organisation des privaten und familiären Alltags, indem wir flexible Arbeitszeiten bieten und unseren Mitarbeitenden das Homeoffice ermöglichen. Mehr zum Thema "Vereinbarkeit von Familie und Beruf" findest Du auf unserer Homepage: Vereinbarkeit von Familie und Beruf
+Wir haben für Dich umfangreiche zusätzliche Leistungen (z.B. betriebliche Altersvorsorge) und weitere tolle Benefits
+Bei Firmenevents genießen wir die gemeinsame Zeit und stärken unsere Teambindung
+Bei Fragen vorab steht Dir unser Personalleiter Andreas Renner sehr gerne zur Verfügung.
+Über das Unternehmen
+Die AGIQON GmbH ist ein IT-Dienstleistungsunternehmen und begleitet ihre Kunden als IT-Full-Service Dienstleister auf dem Weg der digitalen Transformation. Das Portfolio umfasst die Bereiche E-Commerce und Business IT. Die AGIQON GmbH ist sowohl Microsoft-Partner in der Business IT und Shopware-Partner im E-Commerce. Der Sitz unseres Unternehmens befindet sich in Mannheim-Friedrichsfeld im Herzen der Metropolregion Rhein-Neckar.
+In unserem Büro in Mannheim leben wir Tag für Tag die moderne Arbeitswelt. Wir sind sehr stolz auf unser Team von mittlerweile rund 35 Mitarbeitenden. Unsere Arbeit findet nicht nur an unserem Arbeitsplatz statt, sondern wir bewegen uns in den verschiedenen Zonen unseres Büros. Arbeit im Homeoffice ist für uns selbstverständlich und aufgrund der von uns verwendeten Technologie perfekt möglich - der Support durch unser Team fühlt sich für unsere Kundschaft immer gleich an. Unabhängig davon, ob wir in Mannheim oder an einem beliebigen anderen Ort arbeiten.
+Wir möchten den von uns beschrittenen Weg des gesunden, nachhaltigen und konstanten Wachstums unseres Unternehmens konsequent weiterverfolgen. Wenn uns das so gelingt wie bisher, werden wir in den nächsten Jahren zu einem der größten inhabergeführten IT-Dienstleistungsunternehmen im Rhein-Neckar-Kreis werden - das ist unser Ziel. Wachstum steht für uns allerdings nicht über Allem. Unser wichtigstes Ziel besteht darin, weiterhin unsere Qualität zu halten. Denn eben diese Qualität unserer Arbeit, unsere Innovationskraft sowie die Zuverlässigkeit unserer Mitarbeitenden sind das wofür unsere Kundschaft uns als Dienstleistungsunternehmen so schätzt. Jeder unserer Kundinnen und Kunden soll rundum zufrieden sein und hierfür geben wir alle jeden Tag unser Bestes.
+Als Arbeitgeber werden wir weiterhin genau so innovativ sein wie wir es auch als Dienstleister sind. Nur mit glücklichen und zufriedenen Mitarbeitenden können wir unsere Ziele erreichen. Wir freuen uns auf die Zukunft, auf viele neue und spannende Projekte und rundum zufriedene Kundinnen und Kunden.
+Klicke auf "Bewerben" für Details zu den Benefits, dem Team und dem Bewerbungsprozess.

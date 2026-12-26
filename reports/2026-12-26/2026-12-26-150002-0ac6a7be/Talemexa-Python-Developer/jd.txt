@@ -1,0 +1,30 @@
+Company: Talemexa
+Title: Python Developer
+URL: https://www.linkedin.com/jobs/view/4505291066/
+
+---
+
+About The Company
+Next Kraftwerke GmbH operates one of Europe’s largest virtual power plants, connecting thousands of electricity producers, consumers and storages to enable a green electricity market. The company develops solutions for integrating batteries, solar, wind and biogas assets and maintains offices including a location in Cologne-Ehrenfeld, European branches and remote/homeoffice options.
+About The Role
+As a Senior Python Software Developer in the Software & Data Services team, you will build and maintain Python-based applications that enable data exchange with grid operators, participation in balancing (regulation) markets and congestion relief measures such as redispatch. You will work in cross-functional agile teams to develop web applications, APIs and infrastructure automation that support a growing portfolio of renewable-energy assets.
+Qualifications
+Several years of professional experience developing with Python.
+Experience with FastAPI or Django is desirable.
+Frontend experience with JavaScript and ideally Vue.js.
+Familiarity with CI/CD concepts and Infrastructure as Code, and practical experience with Azure, Terraform, GitHub Actions and Ansible.
+Knowledge of cryptographic fundamentals such as hashing, signing, encryption and TLS / S/MIME certificates.
+Knowledge of HTTPS, SFTP and messaging protocols.
+Fluent written and spoken German and English.
+Responsibilities
+Develop Python applications that ensure reliable data exchange with grid operators.
+Design and implement HTTPS and messaging APIs for internal developer teams.
+Develop modern web applications using Python (FastAPI, Django) and JavaScript (Vue.js).
+Operate and automate infrastructure using Azure, Terraform, GitHub Actions and Ansible, and continuously improve CI/CD processes.
+Analyze requirements from official interface specifications and align technical solutions with internal stakeholders.
+Use AI-assisted coding tools and agents to increase development efficiency, support code reviews and detect defects early.
+Work in a cross-functional agile team using practices such as Scrum, pair programming, code reviews and retrospectives.
+Benefits
+Hybrid and flexible working including home office equipment; professional development opportunities such as language courses, coaching and training; JobRad and Deutschlandticket; sports offers (e.g., Urban Sports Club, yoga); regular events (summer party, Christmas party, LAN party, after-work pizza & drinks); external support for finding daycare places and other private and professional challenges.
+Equal Opportunity
+Next Kraftwerke promotes respectful, transparent communication and an inclusive working environment. Applicants of all backgrounds are encouraged to apply.

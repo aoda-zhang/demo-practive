@@ -1,0 +1,30 @@
+Company: Talemexa
+Title: Frontend Developer
+URL: https://www.linkedin.com/jobs/view/4505282310/
+
+---
+
+About The Company
+E.ON Grid Solutions GmbH develops and operates IT platforms, digital products and intelligent services that make energy grids smarter. The organisation focuses on digital, renewable and decentralized energy solutions that create value for millions of people and contribute to Europe’s energy future.
+About The Role
+This is a fixed-term Frontend Developer position (2 years) focused on building modern web applications for IoT and energy-domain use cases. The role delivers user-facing features using React and JavaScript, designs intuitive user interfaces for complex IoT and energy data, and works with product owners, backend engineers and UX specialists to provide seamless, production-ready experiences.
+Qualifications
+Completed degree in Computer Science, Media Informatics, Business Informatics or a comparable field.
+Several years of practical experience in frontend development with solid knowledge of React and JavaScript.
+Proficient use of HTML5, CSS3 and modern frontend technologies.
+Experience with software quality practices, maintainable architecture and testing approaches.
+Strong UX understanding, experience with design systems and responsive applications.
+Experience with CI/CD pipelines and DevOps processes; experience with Microsoft Azure is an advantage.
+Ability to work in a structured way and take responsibility; German language skills at least C1 and English at B2 level.
+Knowledge of IoT, energy or B2B environments is a plus.
+Responsibilities
+Develop modern web applications using JavaScript and React and deliver new features to production quickly.
+Design intuitive user interfaces that make complex IoT and energy data easy to understand.
+Build reusable UI components, maintain and evolve frontend libraries, and help define technical frontend standards.
+Integrate REST APIs and connect frontend and backend systems to create seamless user experiences.
+Continuously improve performance, responsiveness and usability while ensuring high code and product quality.
+Collaborate closely with product owners, backend developers and UX experts to develop solutions that support the energy transition.
+Benefits
+The role includes a two-year contract term. E.ON Grid Solutions lists a range of employer features: learning and development support, attractive collective compensation including Christmas pay and performance-related pay, paid travel time, employee discounts, a 37-hour work week with 30 days of vacation, family services, options for part-time and sabbaticals, company pension schemes and savings benefits, global group accident insurance, health actions (for example flu vaccination), flexible working hours with a mix of mobile work and on-site presence, up to 20 days per year workation abroad, public transport subsidy, and car and bike leasing options. Specific employment terms and eligibility will be provided by the employer.
+Equal Opportunity
+E.ON Grid Solutions values diversity and inclusion and seeks applicants from varied backgrounds. Specific equal opportunity policies and commitments will be provided by the employer.

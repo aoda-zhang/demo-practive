@@ -1,0 +1,49 @@
+Company: Odoo
+Title: Full Stack Software Engineer (m/w/d)
+URL: https://www.linkedin.com/jobs/view/4504248833/
+
+---
+
+Über Odoo DE GmbH
+Odoo entwickelt eine Suite von Open-Source-Betriebsanwendungen, die Unternehmensprozesse von CRM und E-Commerce bis hin zu Buchhaltung und Lagerhaltung abdecken. Das Ziel ist es, einer der weltweit führenden Open-Source-Anbieter zu sein und Software bereitzustellen, die gleichzeitig einfach zu bedienen und voll integriert ist.
+Deine Aufgaben
+Während wir den Großteil unserer Kund:innen mit der Odoo-Standardversion begeistern, entwickeln wir für spezielle Anforderungen maßgeschneiderte Features. Als Software Engineer verwandelst du diese Anforderungen in die Realität und begleitest den gesamten Prozess von der technischen Analyse über die Entwicklung bis hin zum Support. Dabei arbeitest du eng mit unseren Inhouse Business Analysten zusammen.
+Wofür bist du verantwortlich?
+Wirkungsvolle Lösungen entwickeln: In engem Austausch mit unseren Business Analysten übersetzt du die Wünsche unserer Kund:innen aus unterschiedlichsten Branchen in smarte, maßgeschneiderte Odoo-Features.
+Enge Schnittstellen-Kommunikation: Du arbeitest Hand in Hand mit unseren Berliner Business Analysten und stehst im ständigen Austausch mit unseren internationalen Developer-Teams, um Best Practices zu teilen und komplexe Anforderungen optimal umzusetzen.
+Nachhaltigen Erfolg sichern: Du wartest, optimierst und betreust die von dir entwickelten Individuallösungen, um langfristig höchste Qualität zu gewährleisten.
+Unsere Partner befähigen: Durch deine technische Expertise und Beratung unterstützt du unsere Partner dabei, herausragende Odoo-Projekte erfolgreich umzusetzen.
+Fundierter Start: Du absolvierst dein Onboarding in unserem Headquarter in Belgien (inkl. voller Übernahme von Reise- und Unterkunftskosten), lernst unsere internen Standards kennen und vernetzt dich direkt mit den internationalen Dev-Teams.
+Unsere Working Tools:
+Programmiersprachen: Python & JavaScript
+Datenbank: PostgreSQL (mit object-relational mapping)
+Collaboration Platform: GitHub
+Framework: Odoo (ORM, Workflows, Report Engine, BI, AI)
+Entwicklungsmodell: Open Source mit einer starken weltweiten Community
+Das bringst du mit
+Bei Odoo schätzen wir deine Fähigkeiten mehr als den Lebenslauf.
+Sprachkenntnisse: Sehr gute Deutsch- und Englischkenntnisse (C1-C2).
+Hintergrund: Ein abgeschlossenes Studium der (Wirtschafts-)Informatik, eine Fachinformatiker-Ausbildung oder eine vergleichbare technische Qualifikation sowie fundierte praktische Erfahrung in der Softwareentwicklung.
+Technische Skills: Du beherrschst mindestens eine Programmiersprache gut und hast Erfahrung in der Arbeit mit relationalen Datenbanken.
+Lösungsorientierte Mentalität: Du hast Freude daran, komplexe Anforderungen zu analysieren, logisch zu durchdenken und in sauberen, effizienten Code zu übersetzen.
+Kund:innenorientierung: Du verstehst die Business-Logik hinter den Code-Zeilen und hast den Anspruch, echten Mehrwert für die Endanwender zu schaffen.
+Eigeninitiative & Lernbereitschaft: Du agierst selbstständig, arbeitest dich schnell in neue Frameworks ein und hast Lust, dich kontinuierlich weiterzuentwickeln.
+Kommunikationsstärke & Teamgeist: Du kommunizierst aktiv, klar und transparent. So stellst du eine reibungslose Abstimmung mit deinen Inhouse-Kolleg:innen und den internationalen Teams sicher.
+Reisebereitschaft für das Onboarding: Bereitschaft für eine temporäre Einarbeitungsphase in unserem Headquarter in Belgien zu arbeiten.
+Warum Odoo?
+Langweilige 0815 Jobs, mit komplizierten Entscheidungswegen, starren Hierarchien und Micromanaging sind nicht so dein Ding? Cool, unser auch nicht!
+Bei uns wirst du in einer offenen Atmosphäre arbeiten, in der du die Freiheit hast, deine Ideen zu verwirklichen. Garantiert unkompliziert! 😌
+Außerdem ist unser Produkt natürlich super cool und generiert einen wirklichen Mehrwert für unsere Kund:innen.
+Deine Benefits
+BVG-Ticket : Damit du einfach von A nach B kommst.
+Sachbezug oder Urban Sports: Mit deinen monatlichen 50 € hast du die Wahl: Lass dir das Guthaben flexibel auf eine Mastercard buchen oder entscheide dich alternativ für eine Urban Sports M-Mitgliedschaft.
+Food & Drinks : Zentrales Office mit Spreeblick, dazu Snacks, Müsli, und Spaßgetränke, sowie einen Zuschuss zu deinem Mittagessen.
+Work-Life Balance : FFlexible Arbeitszeiten bei einer 38 Stunden Woche und einem hybriden Arbeitsmodell mit 2 Homeoffice Tagen und 3 Office Tagen in unserem Büro in Friedrichshain.
+Company Culture : Regelmäßige End-of-Month Events für alle sowie jedes Quartal ein Budget von 40€ pro Person für Team-Events.
+Go Global - Austauschprogramm : Lust auf Auslandserfahrung? Nach 2 Jahren Odoo hast du die Möglichkeit dich an einen unserer weltweiten Standorte versetzen zu lassen.
+Faires Gehalt: Wir spielen mit offenen Karten. Abhängig von deiner relevanten Berufserfahrung liegt das Bruttojahresgehalt für diese Rolle zwischen 48.000-60.000€.
+Das ist uns wichtig
+Bei Odoo setzen wir uns für ein vielfältiges, inklusives und authentisches Arbeitsumfeld ein.
+Wir begrüßen Bewerbungen von allen Menschen, unabhängig von Alter, Geschlecht, ethnischer Herkunft, Religion, sexueller oder Geschlechtsidentität, Behinderung oder anderen Merkmalen.
+Du hast Lust auf die Stelle, aber dein Profil passt nicht zu 100%.
+Bewirb dich trotzdem! Vielleicht bist du genau die richtige Person für diesen Job!

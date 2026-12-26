@@ -1,0 +1,17 @@
+{
+  "language": "en",
+  "jd_language": "English",
+  "company": "SAP",
+  "role": "Senior AI Agent Engineer - Software Architecture & Operations (f/m/d)",
+  "company_city": "Berlin, Germany",
+  "core_tech": "Java, Spring, TypeScript, Kubernetes, Istio",
+  "source": "LinkedIn",
+  "company_work_area": "Field Service and Asset Management SaaS platform",
+  "engineering_challenge": "integrating AI agents into SaaS products and engineering workflows",
+  "jd_requirements": [
+    "designing and integrating AI agents into SaaS products and engineering workflows",
+    "building secure cloud deployment patterns and agent-ready APIs"
+  ],
+  "jd_file": "jd.txt",
+  "gap": "JD requires strong Java/Spring and TypeScript with 7+ years and a Master's degree in Computer Science/IT; config shows TypeScript 7y and 9+ years overall but Java 0, Spring Boot 0 and a Bachelor of Arts in Journalism (no Master's)."
+}

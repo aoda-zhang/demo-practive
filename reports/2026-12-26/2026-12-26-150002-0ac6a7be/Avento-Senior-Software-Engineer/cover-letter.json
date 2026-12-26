@@ -1,0 +1,17 @@
+{
+  "language": "en",
+  "jd_language": "English",
+  "company": "Avento",
+  "role": "Senior Software Engineer (m/f/d)",
+  "company_city": "Munich, Germany",
+  "core_tech": "React, TypeScript, Java, Spring Boot, PostgreSQL, Azure, AWS, Terraform",
+  "source": "LinkedIn",
+  "company_work_area": "property management services for building owners in Munich",
+  "engineering_challenge": "building and scaling its own property management software platform",
+  "jd_requirements": [
+    "building core features for the property management platform",
+    "migrating acquired property management companies onto the platform"
+  ],
+  "jd_file": "jd.txt",
+  "gap": "JD ideal requires strong Spring Boot/Java experience (config techYears: Java 0, Spring Boot 0; CV shows React/TypeScript/Node.js) and fluent German for legal concepts and operational staff (candidate German A2); both unsupported."
+}

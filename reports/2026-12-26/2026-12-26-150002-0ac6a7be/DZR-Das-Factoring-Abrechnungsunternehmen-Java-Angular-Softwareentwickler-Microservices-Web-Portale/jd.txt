@@ -1,0 +1,45 @@
+Company: DZR - Das Factoring & Abrechnungsunternehmen
+Title: Java / Angular Softwareentwickler (m/w/d) – Microservices & Web Portale
+URL: https://www.linkedin.com/jobs/view/4498707734/
+
+---
+
+Die DZR Deutsches Zahnärztliches Rechenzentrum GmbH ist Teil der Dr. Güldener Gruppe. Die Firmengruppe ist Spezialistin für digitale Lösungen und umfangreiche Services in der Gesundheitsbranche. Rund 35.000 Kunden vertrauen auf unsere Expertise. In der Dentalbranche sind wir als DZR aktiv. Wir sind Marktführer in der zahnärztlichen Privatliquidation. Seit mehr als 40 Jahren entlasten wir unsere Kunden von Verwaltungsaufgaben, schaffen durch Factoring Liquidität und bieten Sicherheit vor Forderungsausfällen. Unsere ausgereiften, qualitativ hochwertigen Dienstleistungen bilden, neben unserer Kundenorientierung und unseren leistungsfähigen IT-Systemen, die Basis unseres langjährigen Erfolgs.
+Java / Angular Softwareentwickler (m/w/d) – Microservices & Web Portale
+Auf dich warten spannende Aufgaben:
+Entwicklung, Weiterentwicklung und Pflege datenbankgestützter Java-Anwendungen im Portalumfeld
+Mitarbeit an der Transformation der bestehenden Systemlandschaft hin zu einer modernen Microservice-Architektur
+Konzeption und Umsetzung von Softwarelösungen im Rahmen von Projekten
+Unterstützung bei Systemmigrationen sowie Integration bestehender Anwendungen in neue Architekturen
+Enge Zusammenarbeit mit Architektur, Fachbereichen und DevOps-Teams zur Umsetzung skalierbarer Lösungen
+Damit begeisterst du uns:
+Abgeschlossene Ausbildung zum Fachinformatiker (Anwendungsentwicklung) oder abgeschlossenes Studium der Informatik bzw. eines vergleichbaren Studiengangs
+Mehrjährige Berufserfahrung (mind. 1+ Jahre) in der Softwareentwicklung als Java-Entwickler
+Sehr gute Kenntnisse in Java (Java 11 oder höher)
+Erfahrung mit Spring Boot, REST-APIs sowie Microservices-Architekturen
+Idealerweise Erfahrung mit Angular im Frontend-Umfeld
+Sicherer Umgang mit Datenbanken und Schnittstellenentwicklung
+Selbstständige, strukturierte und qualitätsorientierte Arbeitsweise
+Teamfähigkeit, Eigeninitiative und Interesse an moderner Softwarearchitektur
+Sehr gute Deutschkenntnisse (C2-Niveau), da die Kommunikation im Projekt- und Teamumfeld ausschließlich auf Deutsch erfolgt. Bitte beachte: Ohne diese Voraussetzung ist eine Berücksichtigung im Auswahlprozess leider nicht möglich
+Darauf kannst du dich freuen:
+Aus- und Weiterbildung
+Betriebliche Altersvorsorge
+Betriebsarzt
+Familienservice
+Flexible Arbeitszeiten
+Gesundheitsmaßnahmen
+Jobrad
+Jobticket
+Mitarbeiterevents
+Sport- und Fitnessangebote
+Corporate Benefits
+Hybrides Arbeiten: 1 Tag Büro, 4 Tage Home Office
+Firmenlaptop
+Obstkorb & Freitagsfrühstück
+Klingt gut?
+Dann freuen wir uns auf deine aussagekräftige Online-Bewerbung.
+Gegenseitiger Respekt und Toleranz sind Teil unserer Unternehmenskultur. Wir heißen Bewerbungen aller Menschen herzlich willkommen und freuen uns über das Interesse ein Teil der Dr. Güldener Gruppe zu werden! Dabei unterscheiden wir nicht nach ethnischer, nationaler oder sozialer Herkunft, Geschlecht, Hautfarbe, religiöser Anschauung und sexueller Identität. Bei der Dr. Güldener Gruppe sehen wir Diversität als Bereicherung und fördern Chancengleichheit.
+Gerhard Kirchner
+Personalreferent
+Tel: +49 711 99373-1313

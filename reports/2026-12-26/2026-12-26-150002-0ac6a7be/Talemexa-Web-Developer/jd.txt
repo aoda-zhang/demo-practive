@@ -1,0 +1,29 @@
+Company: Talemexa
+Title: Web Developer
+URL: https://www.linkedin.com/jobs/view/4505285222/
+
+---
+
+About The Company
+Liebherr-Digital Development Center GmbH in Ulm develops digital solutions for the entire Liebherr Group. The team combines software development, engineering and data science to deliver projects across the Liebherr product portfolio with the mission of creating outstanding digital experiences.
+About The Role
+As a 3D Web Visualization Developer you will design, implement and maintain web applications that provide interactive 3D visualizations of Liebherr products. The role transforms product requirements into engaging visual experiences, implements 3D scenes and interactions, creates web-suitable 3D assets, and ensures performance and compatibility across target devices while collaborating in interdisciplinary, agile teams.
+Qualifications
+B.Sc. or M.Sc. in Computer Science, Media Informatics, Computer Graphics or a related field.
+At least 3 years of professional experience in software development.
+Solid understanding of 3D computer graphics concepts.
+Experience in 3D modelling using tools such as Blender or Autodesk 3ds Max.
+Familiarity with Three.js, TypeScript and Vue.js is a strong advantage.
+Good spoken and written German and excellent English.
+High motivation and ability to collaborate effectively in agile teams.
+Responsibilities
+Develop and maintain web applications featuring interactive 3D visualizations.
+Translate product requirements into clear, engaging visual experiences for web users.
+Implement 3D scenes, user interactions and visualization features for web-based rendering.
+Create and prepare 3D assets optimized for web performance and rendering pipelines.
+Ensure application performance and broad compatibility with target devices and browsers.
+Collaborate within interdisciplinary teams and contribute as an enthusiastic agile team member.
+Benefits
+A challenging and interesting range of activities within an internationally successful group. The company offers a secure job with the social contributions of a modern organisation and pays a performance-based salary.
+Equal Opportunity
+The employer's equal opportunity policy was not provided; applicants from diverse backgrounds are welcome to apply.

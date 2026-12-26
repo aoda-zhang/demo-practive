@@ -1,0 +1,29 @@
+Company: Talemexa
+Title: Backend Engineer
+URL: https://www.linkedin.com/jobs/view/4505288078/
+
+---
+
+About The Company
+Haufe Group SE is the employer offering this role for the smartsteuer.de product based in Hannover, Germany. smartsteuer.de provides an online tax return service focused on simplicity and user-friendly design. The team in Hannover emphasizes clarity, a positive working atmosphere and collaborative product development.
+About The Role
+We are hiring a Software Engineer (full-time) to join the smartsteuer.de team in Hannover as soon as possible (JobID: REF572O). In this role you will take responsibility for evolving the core product used by hundreds of thousands of users each year. You will work in an agile, self-organized team on the full stack—primarily on backend development with Java and Kotlin (Spring Boot) and frontend development with React—maintaining and modernizing a long-established codebase, improving test coverage, and building internal tools to increase team productivity. The role expects close collaboration with product and domain experts; specific prior tax-domain knowledge is not required.
+Qualifications
+Several years of professional experience in full-stack software development, ideally with Java or Kotlin and Spring Boot on the backend and React on the frontend.
+Experience working with grown, imperfectly documented codebases and the ability to treat them as maintainable, evolvable systems rather than obstacles.
+Practical experience with modern development tools and readiness to use agentic coding tools and AI-assisted analysis and test generation productively.
+Experience connecting or implementing an MCP server and familiarity with its underlying concepts and protocols.
+Ability to work independently and proactively, take responsibility for topics, and make well-founded decisions where not all requirements are predefined.
+Very good German language skills (minimum C1).
+Responsibilities
+Take responsibility for further developing the core smartsteuer.de product across the stack in an agile, self-organized team.
+Work full-stack within the current technology stack: backend with Java and Kotlin based on Spring Boot, frontend with React, and database to UI concerns.
+Navigate, evaluate and plan changes in a codebase that has evolved over years; assess solution approaches, estimate effort and risks, and decide where to extend carefully versus where to modernize consistently.
+Maintain and improve codebase health through refactoring, increasing test coverage and gradually addressing technical debt without disrupting production operations.
+Adopt and promote modern engineering tools, including code agents and AI-supported analysis and test generation, and help the team use them effectively.
+Collaborate closely with product managers and domain experts; develop independent helper tools that improve team effectiveness.
+Use the provided individual training budget and learning resources to continuously expand professional skills.
+Benefits
+The company offers hybrid working with a fixed in-office day on Wednesdays in Hannover (candidates in or near Hannover preferred), a personal onboarding program (onboarding app, welcome days, welcome kit, campus tour, welcome buddy), an individual annual training budget of €1,500 plus access to Haufe Learning Experience (eLearnings and trainings), flexible working hours and trust-based time model, the possibility to work abroad temporarily, attractive time-credit model options (e.g., sabbatical or early retirement) and company pension, choice of modern hardware (macOS or Windows), free coffee and tea, subsidized company restaurants, campus pack station, health offerings (Epassi/Hansefit, health portal, checks, sport offers), community rooms and an annual company Christmas event.
+Equal Opportunity
+Haufe Group SE welcomes applications from all qualified candidates. Employment decisions are based on qualifications and fit for the role.

@@ -1,0 +1,17 @@
+{
+  "language": "en",
+  "jd_language": "English",
+  "company": "Doctolib",
+  "role": "Senior Software Engineer FullStack Kotlin / React - Berlin (f/m/d)",
+  "company_city": "Berlin, Germany",
+  "core_tech": "React, TypeScript, Kotlin, Rails, Java, Python, Swift, React Native",
+  "source": "LinkedIn",
+  "company_work_area": "digital tools for healthcare professionals and patients across Europe",
+  "engineering_challenge": "integrating German healthcare interoperability infrastructure and FHIR standards",
+  "jd_requirements": [
+    "integrating German healthcare interoperability infrastructure and FHIR standards",
+    "building fullstack solutions that connect the platform to complex healthcare infrastructure"
+  ],
+  "jd_file": "jd.txt",
+  "gap": "JD requires 6+ years of fullstack experience with strong Kotlin and React/TypeScript, healthcare interoperability experience (FHIR, HL7, Telematik-Infrastruktur, eRezept, GDT) and German digital health ecosystem familiarity; config/CV show React 8y, TypeScript 7y, JavaScript 9y, Node.js 5y, but no configured Kotlin or Java years (techYears Kotlin absent, Java 0) and no healthcare-interoperability experience."
+}

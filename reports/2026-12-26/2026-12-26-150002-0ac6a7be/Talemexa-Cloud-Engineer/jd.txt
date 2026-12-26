@@ -1,0 +1,35 @@
+Company: Talemexa
+Title: Cloud Engineer
+URL: https://www.linkedin.com/jobs/view/4505287100/
+
+---
+
+About The Company
+HyPlus Solutions GmbH is an IT services and consulting firm supporting clients through digital transformation. The company delivers services from requirements analysis and solution architecture to software development, implementation and operations. HyPlus operates across multiple countries and industry domains — including automotive, retail, banking & insurance and the public sector — and works with roughly 800 colleagues in Germany, Poland, Lithuania, Romania and India. HyPlus uses Microsoft technologies where appropriate while remaining technology‑agnostic and encourages considered use of AI and modern development tools.
+About The Role
+The Senior Cloud Engineer Azure will design and implement modern cloud solutions primarily on Microsoft Azure, contribute in cross‑functional agile teams (Scrum), and support customers through cloud migrations, architecture reviews and ongoing operations. The role involves developing cloud‑native applications, microservices and APIs, automating deployments and CI/CD pipelines, and actively sharing knowledge with clients and colleagues.
+Qualifications
+Completed IT‑related degree or equivalent qualification.
+German language proficiency at C1/C2 level.
+Residence in Germany; ideally located near Ratingen or Frankfurt.
+Deep understanding of Azure IaaS and PaaS services for solution architecture and implementation.
+Several years of experience in .NET software development and Azure cloud projects.
+Experience with frontend and backend technologies such as C#/.NET, ASP.NET, Angular, Blazor, MAUI, web services, frameworks and related tools.
+Experience with relational (SQL) and NoSQL databases, messaging systems, microservices and APIs.
+Experience with containerization and Kubernetes.
+Experience in DevOps practices including CI/CD, deployment automation and scripting.
+Knowledge of monitoring & logging, networking, security and identity & access management (IAM).
+Analytical thinking, personal responsibility, teamwork and strong communication skills in German and English.
+Nice to have: experience with additional Azure services and SaaS products (ERP, CRM, Collaboration, Power Platform, AI Services), Azure certifications, DevSecOps, test automation, environment management, and knowledge of other hyperscalers (AWS/GCP).
+Responsibilities
+Develop modern cloud solutions based on Azure and complementary technologies.
+Participate in varied projects across industries and business domains.
+Implement new requirements within agile Scrum teams together with customers and colleagues.
+Design and evolve microservices, APIs, integration solutions and cloud‑native applications.
+Contribute to automation of deployments and advancement of CI/CD pipelines.
+Support cloud migrations, cloud transformations and conduct architecture reviews.
+Share knowledge actively with customers and colleagues and provide support for technical questions.
+Benefits
+Attractive compensation (competitive fixed salary plus performance‑based commission), defined career progression, continuous training and certification opportunities, access to industry events, flexible hybrid/remote working and flexible hours, collegial work culture. Additional benefits mentioned include a health budget, team offsites, modern technical equipment, a mobility package and company bike (JobRad).
+Equal Opportunity
+HyPlus states it values diversity and aims to create an inclusive work environment where employees feel welcome and appreciated.

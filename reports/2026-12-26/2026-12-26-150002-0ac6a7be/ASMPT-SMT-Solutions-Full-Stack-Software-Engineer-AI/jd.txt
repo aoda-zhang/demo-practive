@@ -1,0 +1,48 @@
+Company: ASMPT SMT Solutions
+Title: Full Stack Software Engineer AI (m/w/d)
+URL: https://www.linkedin.com/jobs/view/4499777723/
+
+---
+
+ENABLING THE DIGITAL WORLD
+Willkommen bei ASMPT. Hier bist du auf dem direkten Weg in das digitale Zeitalter. Mit 10.600 Mitarbeitenden weltweit sind wir technologischer Prozesspartner für die Elektronikindustrie und brennen für innovative Automatisierungsstrategien am Puls der Zeit.
+Mit unseren smarten Lösungen fordern unsere passionierten Teams den technischen Status quo immer wieder heraus und setzen so neue Maßstäbe für die Fertigung von Smartphones, Computern, Netzwerken, autonomen Fahrzeugen, intelligenten Maschinen sowie modernster Medizin- und Energietechnik.
+Das geht nur mit Leidenschaft, Teamgeist und neugierigen Profis. Bei uns gibt es tolle Leute und leidenschaftliche Menschen, die gemeinsam etwas verändern wollen.
+Gestalte die Elektronikfertigung und Automatisierungstrends der Zukunft als
+Full Stack Software Engineer AI (m/w/d)
+Verstärke unser Software-Team am Standort München!
+Hier machst Du den Unterschied:
+Entwicklung der nächsten Generation von ASMPT WORKS sowie aktive Mitgestaltung des digitalen Wandels in der Elektronikindustrie
+Verantwortung für zentrale Softwarekomponenten vom Frontend über Services bis hin zu AI-gestützten Funktionen
+Einbringung modernster Technologien wie generative KI, Cloud-Plattformen und DevOps-Praktiken in produktive Anwendungen
+Zusammenarbeit mit erfahrenen Architekten, Product Ownern und internationalen Engineering-Teams bei der Entwicklung von Lösungen mit globaler Reichweite
+Gestaltung technischer Konzepte, Etablierung von Best Practices sowie Unterstützung bei der kontinuierlichen Weiterentwicklung des Engineering-Levels
+Sicherstellung der erfolgreichen Überführung innovativer Ideen in robuste Produkte mit echter Wirkung
+Damit begeisterst Du uns:
+Abgeschlossenes Hochschulstudium im Bereich Computer Science, Informatik, Software Engineering, Maschinenbau oder einer vergleichbaren Ingenieur- bzw. IT-Fachrichtung
+Fundierte Erfahrung in der Full-Stack-Entwicklung moderner Softwarelösungen
+Sehr gute Kenntnisse in C#/.NET, TypeScript, JavaScript, REST APIs und Datenbanken
+Ausgeprägtes Interesse an AI, Automatisierung und modernen Softwarearchitekturen sowie deren praxisorientierter Einsatz
+Ganzheitliches Denkvermögen, hohe Eigenverantwortung und ausgeprägte Umsetzungsstärke bei technischen Fragestellungen
+Freude am Wissensaustausch und an der Zusammenarbeit in interdisziplinären Teams
+Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift
+Deine Vorteile:
+Attraktives Gehalt nach Tarif für die bayerische Metall- und Elektroindustrie mit Weihnachts- und Urlaubsgeld
+Betriebliche Altersvorsorge sowie Bonuszahlungen bei Unternehmenserfolgen
+Flexible Arbeitszeitmodelle mit der Möglichkeit zum Homeoffice
+35 Stunden reguläre Wochenarbeitszeit und 30 Tage Urlaub
+Helle und moderne Arbeitsräume mit ergonomischen Arbeitsplätzen
+Kantinenzuschuss (am Standort München)
+Zentrale Innenstadtlage mit kostenlosen Parkplätzen und guter Verkehrsanbindung (PKW, Bus, U-Bahn und S-Bahn) + Jobticket
+Familienfreundlichkeit, z. B. Kooperation mit Eltern-Kind-Initiative am Standort München
+Regelmäßige Mitarbeiterevents: Sommerfest, Oktoberfest, B2Run
+Wertschätzendes Miteinander mit starkem Zusammenhalt, offener Gesprächskultur und einem familiären Betriebsklima
+Gesundheitsförderung: Wellpass, Gesundheitstage, Sozialberatung, Betriebsärztlicher Dienst
+Attraktive Corporate Benefits: Produkte und Dienstleistungen namhafter Anbieter für Mode, Technik und Wohnen
+Dein Weg zu uns:
+ASMPT setzt auf den Charakter - unabhängig von ethnischem Hintergrund, Geschlecht, Alter, Religion, Identität oder Behinderung. Wir legen Wert auf Chancengleichheit und freuen uns über Deine Bewerbung.
+Wir sind schon gespannt auf Dich, Deine Unterlagen und Deinen Eintrittstermin. Lass uns am besten alles in 2 Minuten über den "Jetzt bewerben"-Button zukommen. Wir freuen uns!
+Hier bewerben
+JobID: 1456
+ASMPT GmbH & Co. KG | Rupert-Mayer-Straße 48 | 81379 München
+asmpt.com | smt.asmpt.com

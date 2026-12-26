@@ -1,0 +1,17 @@
+{
+  "language": "en",
+  "jd_language": "English",
+  "company": "Catapult",
+  "role": "Senior Software Engineer",
+  "company_city": "Cologne, Germany",
+  "core_tech": "Angular, TypeScript, JavaScript, Kotlin, Java, SQL, Spring Boot",
+  "source": "LinkedIn",
+  "company_work_area": "sports performance analytics platforms for professional teams",
+  "engineering_challenge": "building the IMPECT scouting and analytics platform for football clubs",
+  "jd_requirements": [
+    "building Angular web applications and Java Spring Boot APIs for scouting and analytics platforms",
+    "designing database schemas and optimizing query performance in backend applications"
+  ],
+  "jd_file": "jd.txt",
+  "gap": "JD requires 5+ years software development with demonstrated TypeScript/JavaScript/Angular, Kotlin/Java, SQL and database schema design; config/CV show React 8y, TypeScript 7y, JavaScript 9y, Angular 2y, but no configured Kotlin, Java (0) or SQL (0) years and no Spring Boot experience."
+}

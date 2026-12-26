@@ -1,0 +1,17 @@
+{
+  "language": "en",
+  "jd_language": "English",
+  "company": "trivago",
+  "role": "Software Engineer - AI & Productivity Solutions",
+  "company_city": "Düsseldorf, Germany",
+  "core_tech": "React, TypeScript, Azure",
+  "source": "LinkedIn",
+  "company_work_area": "hotel price metasearch across booking sites",
+  "engineering_challenge": "building internal AI copilots and productivity tools",
+  "jd_requirements": [
+    "building internal AI apps, integrations, copilots and chatbots",
+    "turning colleague workflows into shipped software"
+  ],
+  "jd_file": "jd.txt",
+  "gap": "JD ideally asks for C#/.NET, React/TypeScript and Azure; config shows React 8y, TypeScript 7y, Azure 5y but .NET Core 0 and no C# years configured."
+}

@@ -1,0 +1,42 @@
+Company: Materna
+Title: Angular Frontend Developer / Senior Developer (f/m/x)
+URL: https://www.linkedin.com/jobs/view/4506371943/
+
+---
+
+Are you passionate about Angular and TypeScript and enjoy building modern web applications that make a real difference? Do you want to create intuitive, accessible user interfaces, work with modern technologies and collaborate with international colleagues? At Materna, we develop digital solutions for large platforms used by companies and public administrations across Europe.
+Then join #TeamMaterna as an Angular Frontend Developer / Senior Developer (f/m/x)! Whether you want to deepen your frontend expertise or take on greater responsibility for frontend architecture and technical decisions, you'll have the opportunity to contribute your ideas, grow professionally and help shape the future of digitalisation
+This position is available in Germany and Greece, offering a hybrid working model at one of our local Materna offices.
+As an Angular Frontend Developer / Senior Developer, you will ...
+develop modern, accessible web applications using Angular and TypeScript, creating intuitive digital experiences for a wide range of users.
+connect frontend applications to backend services and integrate APIs, including GraphQL backends-for-frontends.
+implement real-time updates using server-sent events to deliver responsive and reliable user experiences.
+ensure accessibility in line with WCAG standards and implement secure session handling.
+maintain high software quality by developing automated unit and component tests.
+contribute to frontend architecture, development standards and code reviews, sharing your knowledge with colleagues.
+as a Senior Developer, take additional responsibility for technical decisions, shape frontend standards and support colleagues through mentoring and technical guidance.
+What you'll bring
+Your Qualifications And Skills
+A degree in computer science, business informatics or a comparable field, or equivalent practical experience
+Several years of professional experience in frontend development, including technical leadership experience for a Senior position.
+Strong hands-on experience with Angular and TypeScript and a solid understanding of modern frontend development
+Practical experience developing accessible web applications in line with WCAG standards
+Experience integrating APIs and implementing frontend security measures, including Content Security Policy (CSP) and anti-CSRF protection
+Familiarity with GraphQL, design systems or Playwright is an advantage
+Excellent English skills (C1 level or higher), both written and spoken, and confidence working in international, multicultural teams
+What Sets You Apart
+You care about the people who use your applications and enjoy creating intuitive, accessible digital experiences for users with different needs.
+You value open communication, actively share your knowledge and enjoy collaborating with UX designers, backend developers and other colleagues.
+You take ownership of your work, welcome constructive feedback and continuously strive to improve usability, accessibility and software quality.
+As a Senior Developer, you also enjoy taking technical responsibility, providing constructive code reviews and supporting colleagues in developing their frontend and accessibility expertise.
+What you can expect from us
+Work your way: Enjoy the flexibility of hybrid working, with at least 40% of your working time available for mobile work, helping you balance collaboration, flexibility and everyday life.
+Better together: Great teamwork knows no borders. Collaborate with colleagues from different countries, share ideas and enjoy being part of a team that brings people together.
+Exciting projects: From businesses to public institutions, we help shape digitalisation across Europe. Work on meaningful projects where your expertise and ideas make a difference.
+Room to grow: Whether you're growing your expertise or already an established specialist, we'll support your next steps with learning opportunities and career paths in technology and leadership.
+Interested? Become part of the Materna story!
+We look forward to getting to know you! If your application is shortlisted, the first step will be a virtual interview. We will keep you informed about the next steps throughout the process.
+If you have any questions, don’t hesitate to get in touch with us.
+Anne-Kathrin Buchloh
+Business Partner Talent Acquisition
+anne-kathrin.buchloh@materna.group
