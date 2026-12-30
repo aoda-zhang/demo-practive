@@ -1,0 +1,120 @@
+Company: Instaffo
+Job title: Softwareentwickler Frontend (m/w/d)
+Canonical URL: https://www.linkedin.com/jobs/view/4507059872/
+
+--- About the job ---
+
+About the job
+Du bist interessiert an der Stelle als Softwareentwickler Frontend (m/w/d) bei ALL IN Group GmbH (myposter)?
+
+Auf Instaffo kannst du dich für diesen und weitere Jobs ohne großen Aufwand bewerben. Erstelle dein Profil in unter 2 Minuten und starte den Bewerbungsprozess mit nur wenigen Klicks.
+
+Anforderungen
+
+Bitte beachte, dass für diese Stelle eine Arbeitserlaubnis für Deutschland erforderlich ist.
+
+Sprache: Deutsch - Fließend (C1)
+
+
+Du hast ein Studium oder eine Ausbildung und mindestens zwei Jahre Erfahrung in der Frontend Entwicklung
+Du beherrschst Vue.js, React oder Svelte auf einem Level, bei dem Du Dich leidenschaftlich tief in komplexe Webapplikationen reinfuchst
+Du lebst Clean Code sowie nachhaltige Architekturen und gibst Dich aus Überzeugung nie mit Mittelmaß oder gut genug zufrieden
+Du handelst auch bei Unsicherheit proaktiv und lernst aus Fehlern, ohne in Schockstarre zu verfallen
+Du hast Lust auf echtes Teamplay ohne Politik, gibst direktes Feedback und brennst darauf, Dich aus eigenem Antrieb stetig weiterzuentwickeln
+Du probierst leidenschaftlich gern neue KI Tools aus und findest mutig Wege, Deine tägliche Arbeit damit noch smarter zu gestalten
+Du sprichst fließend Deutsch, mindestens B2 Niveau
+
+
+Tätigkeiten
+
+
+Du entwickelst moderne Features für die internationale JUNIQE Plattform und übernimmst die volle Ownership von der ersten Idee bis zum Deployment
+Du arbeitest ohne Ego crossfunktional mit Backend, Produkt und Design zusammen und teilst Dein Wissen aktiv, um das Gesamtprodukt sichtbar zu verbessern
+Du gestaltest unsere Frontend Architektur mutig mit, triffst schnelle Entscheidungen bei neuen Technologien und setzt Impulse, die uns technisch voranbringen
+Du sorgst mit sauberem Code für maximale Stabilität und hast den Anspruch, den Status quo unserer User Experience immer wieder zu challengen, gerade dort wo Design und Performance aufeinandertreffen
+Du kommunizierst Klartext, priorisierst gemeinsam im Team die wichtigsten Themen und verlierst auch bei hohem Tempo nie den Fokus auf Qualität
+Du nutzt KI Agenten und smarte Coding Tools, um Deine Workflows mit Vollgas zu beschleunigen und komplexe Lösungen effizient zu wuppen
+
+
+UNSER STACK:
+
+
+Vue 3, Nuxt 3, NestJS, Vite, TypeScript, Pinia, PiniaORM
+Tools: ESLint, Stylelint, SpeedCurve, Lerna, Storyblok
+Tests: Vitest, Playwright
+A/B Tests: Split.io
+Logging/Monitoring: Datadog
+Versionierung: GitHub
+Continuous Integration: GitHub Actions
+Hosting: AWS
+Dokumentation: Confluence
+Ticketing: Jira
+
+
+Von A wie AWS bis Z wie Zend Framework: Entdecke in unserem Tech Radar, wie wir Technologien bewerten, und wirf einen Blick in unseren Tech Stack, um die Tools unserer Projekte zu entdecken!
+
+Wir sind stolz darauf, die Weiterentwicklung von Open Source Software über GitHub zu unterstützen.
+
+Team
+
+Deine Rolle, Deine Wirkung
+
+
+Du triffst technische Entscheidungen direkt im Team und bringst Deine Ideen ohne Umwege ein
+Dein Code hat bei JUNIQE internationale Reichweite und prägt das Erlebnis von Kunden in mehreren Ländern
+Du arbeitest am Puls der Zeit mit modernsten Technologien und hast den Freiraum neue Tools direkt in die Tat umzusetzen
+
+
+Was Dich bei uns erwartet
+
+
+Keine Ego-Show, kein Leerlauf: Bei uns zählt, wer mitdenkt, anpackt und mitgestaltet
+Entwicklung, die zu Dir passt: Quartalsziele, Feedbackgespräche & Weiterbildung ohne Budgetdeckel - mit Raum für Eigeninitiative und Entwicklung im Alltag
+KI als Werkzeug: Du arbeitest mit den neuesten Tools und automatisierst, was geht
+Fünf Tage Präsenz für starken Teamspirit: Arbeiten vor Ort mit Flexibilität durch Homeoffice-Ausnahmen und 10 FLEX DAYS
+Familienfreundliche & selbstbestimmte Arbeitsweise: Vertrauensarbeitszeit und Gleitzeit für eine Arbeitsgestaltung, die zu Deinem Alltag passt
+Gesund & mobil bleiben: EGYM Wellpass, Jobrad oder MINI-Leasing - Du hast die Wahl
+Teamevents mit Charakter: Bei Sommerfest, Pub Quiz, Grillrunde & Co. feiern wir Erfolge & unser Miteinander
+
+
+Über das Unternehmen
+
+Du brennst für hochwertige Produkte, smarte Technologie und echte Expertise? Du möchtest wie wir nur Lösungen mit Wow-Faktor in die Welt bringen und Dich selbst immer wieder neu herausfordern? Perfect - It’s a match! Ob Vollzeit oder Teilzeit, ob in High Heels oder in Pantoffeln: Das entscheidest Du. Denn bei uns zählen kluge Köpfe, die was drauf haben!
+
+Wer sind wir?
+
+Wir sind die ALL IN GROUP - ein führender Player im E-Commerce. Klingt groß? Ist es auch. Unter einem Dach vereinen wir starke Marken wie MYPOSTER, JUNIQE, Kartenliebe, ArtPhotoLimited, ALL IN VENTURES und unsere Produktion die Printhouse. Alle mit eigener Identität, Zielgruppe und Produktwelt: von personalisierten Fotoprodukten über Wandkunst bis hin zu ikonischer Fotografie. Was uns verbindet, ist eine gemeinsame Haltung, echtes Teamplay und der Anspruch an so richtig gute Qualität. Technologie und Innovation sind in unserer DNA. Und ja: Wir bringen über ein Jahrzehnt Erfahrung im Produkt- und Printumfeld mit.
+
+Unsere Mission: Menschen weltweit dabei helfen, ihre Geschichten sichtbar zu machen. Hochwertig, kreativ und persönlich. Dafür geben über 400 Macher:innen an sechs Standorten Vollgas: E-Commerce-Profis, Produktions-Asse, Tech-Brains und kreative Köpfe mit Herzblut.
+
+Was uns besonders macht? Wir produzieren selbst, direkt in Deutschland, und bringen dabei Technik, Qualität und Design in Einklang. Maßanfertigung ist für uns kein Sonderfall, sondern Standard. Jeder Artikel wird auf Bestellung produziert, mit viel Liebe zum Detail und echter Begeisterung fürs Ergebnis.
+
+Unsere Werte? Klartext, Teamspirit, Herzblut und der Wille, immer noch besser zu werden. Kein Mittelmaß, kein Ego, dafür jede Menge Leidenschaft, Tempo und ein bisschen Nerd-Faktor. 💥
+
+Was macht es besonders, für uns zu arbeiten?
+
+Unsere Teams bestehen aus hochqualifizierten Köpfen, die in ihrem Fach richtig was draufhaben. Sie denken nicht in Zuständigkeiten, sondern in Lösungen und geben alles dafür, die Zukunft von der ALL IN GROUP zu gestalten.
+
+Wir wachsen schnell, aber nicht kopflos.
+
+Nachhaltiges, profitables Wachstum ist unser Anspruch, weil wir unabhängig bleiben und aus eigener Kraft investieren wollen. Das gibt uns die Freiheit, mutig zu sein und die Verantwortung, es klug zu tun.
+
+Stillstand? Gibt’s bei uns nicht.
+
+Unsere Welt dreht sich täglich weiter und wir gestalten sie mit. Ob neue Prozesse, Produkte oder Tools: Wer hier arbeitet, kann Dinge verändern. Wir lieben Tempo, treffen Entscheidungen lieber heute als morgen und ermutigen unser Team, Neues einfach mal auszuprobieren. Fehler? Dürfen passieren. Hauptsache, wir lernen daraus.
+
+Was uns verbindet:
+
+Ein ehrgeiziger Spirit, gegenseitiges Vertrauen und ein Team, das sich aufeinander verlassen kann. Wir kommunizieren offen, direkt und auf Augenhöhe.
+
+Und wir wissen: Nur wenn man sich wohlfühlt, kann Großes entstehen.
+
+Darum feiern wir auch gern mal zwischendurch:
+
+Ob beim Sommerfest, bei kleinen Office-Partys oder einer Runde Sport nach Feierabend –
+
+wir lachen viel, arbeiten hart und haben zusammen Spaß.
+
+Klicke auf "Bewerben" für Details zu den Benefits, dem Team und dem Bewerbungsprozess.
+
+

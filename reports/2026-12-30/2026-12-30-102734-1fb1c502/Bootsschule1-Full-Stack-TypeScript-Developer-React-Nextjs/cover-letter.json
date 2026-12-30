@@ -1,0 +1,17 @@
+{
+  "language": "de",
+  "jd_language": "German",
+  "company": "Bootsschule1",
+  "role": "Full-Stack TypeScript Developer",
+  "company_city": "Grünwald",
+  "core_tech": "TypeScript, React, Next.js, Node.js",
+  "source": "LinkedIn",
+  "company_work_area": "Online-Lernplattform für den Bootsführerschein",
+  "engineering_challenge": "die Weiterentwicklung der Lernplattform und Buchungsstrecke",
+  "jd_requirements": [
+    "Online-Lernplattform: Lernmodule, Prüfungstrainer und Lernfortschritt",
+    "Website und Buchungsstrecke: Kursbuchung, Checkout und Landingpages"
+  ],
+  "jd_file": "jd.txt",
+  "gap": "Sehr gute Deutschkenntnisse (A2), Prisma und relationale Datenbanken nicht im CV belegt"
+}

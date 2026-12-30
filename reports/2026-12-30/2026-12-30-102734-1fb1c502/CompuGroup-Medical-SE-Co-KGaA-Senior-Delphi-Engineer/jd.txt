@@ -1,0 +1,46 @@
+Company: CompuGroup Medical SE & Co. KGaA
+Job title: Senior Delphi Engineer (m/w/d)
+Canonical URL: https://www.linkedin.com/jobs/view/4419055977/
+
+--- About the job ---
+
+About the job
+Als führendes Unternehmen im Bereich Softwarelösungen für das Gesundheitswesen sind wir in 19 Ländern tätig und beschäftigen über 9.000 engagierte Mitarbeitende. Du wirst in einem dynamischen und innovativen Umfeld arbeiten, das voller Möglichkeiten steckt. Mit Deinem Einsatz und Deiner Leidenschaft hast Du die Gelegenheit, einen nachhaltigen Unterschied zu machen.
+
+CGM Leverages AI: Wir suchen Menschen, die die Kraft von KI im E-Health-Umfeld spüren, den Wandel mitgestalten wollen und mit neugieriger Leidenschaft erkennen, wie Technologie Gesundheit smarter, einfacher und besser machen kann.
+
+Gemeinsam gestalten wir das Gesundheitssystem der Zukunft. Werde Teil unserer Mission und mache den Unterschied – für eine Welt, in der Wissen Leben rettet!
+
+Dein Beitrag
+
+
+Du entwickelst und wartest das ifap Praxiscenter, unser Delphi-basiertes Produkt für Apotheken und Verordnerinnen und Verordner, in einem gemischten Stack aus modernem und Legacy-Delphi und im Zusammenspiel mit der ABDA-/IFA-Arzneimitteldatenbank sowie KBV-BMP-Standards.
+Du konzipierst und implementierst Änderungen, die Performance, Stabilität und die Integration mit modernen Services (.NET, Express.js, MSVC-Komponenten) messbar verbessern.
+Du arbeitest eng mit dem ifap-Team und dem AI-Fullstack-Team zusammen, um Delphi-Komponenten sauber mit modernen Web- und Datendiensten zu verbinden und nachhaltige Integrationspfade zu etablieren.
+Du nutzt Claude Code und AI-Agents gezielt zur Beschleunigung von Refactoring, Analyse und Dokumentation der bestehenden Delphi-Codebasis und gibst gewonnene Insights strukturiert ins Team zurück.
+Du gestaltest die Modernisierungsroadmap des Praxiscenters aktiv mit und findest die richtige Balance zwischen verlässlicher Lieferung und schrittweiser Weiterentwicklung der Plattform.
+
+
+Das Bringst Du Mit
+
+
+Mehrjährige Erfahrung in der Delphi-Entwicklung, idealerweise in geschäftskritischen, langjährig gewachsenen Anwendungssystemen mit hohem Anspruch an Verfügbarkeit und Datenqualität.
+Abgeschlossenes Hochschulstudium (vorzugsweise Master) in Informatik, Wirtschaftsinformatik, Mathematik, Elektrotechnik oder einem vergleichbaren technischen Studiengang mit sehr guten Leistungen.
+Fundiertes Wissen zu relationalen Datenbanken (z.B. SQL Server, Oracle, PostgreSQL) und Integrationsmustern, inklusive Erfahrung mit Legacy-Modernisierung; sicherer Umgang mit Build-, Deployment- und Versionsverwaltungstools; nachweislich effektiver Einsatz von AI im Software-Engineering, idealerweise inklusive Claude Code (Agents, Skills, Workflows), AI-Pipelines und Context Engineering.
+Fließendes Deutsch und fließendes Englisch in Wort und Schrift, sodass Du sowohl mit deutschsprachigen Fachbereichen als auch in internationalen Teams souverän agieren kannst.
+Ausgeprägte Problemlösungsstärke, pragmatisches, eigenverantwortliches Arbeiten, hohe Proaktivität, Innovationsfreude und ein unternehmerisches Mindset mit klarem Alignment zu unserem Healthcare-Purpose und der Verantwortung für Patientensicherheit.
+
+
+Das Kannst Du Von Uns Erwarten
+
+
+Mobile Work: Arbeite flexibel an zwei Tagen pro Woche mobil und an 3 Tagen vor Ort.
+Attraktive Standorte: An unseren Standorten erwarten Dich neben voll ausgestatteten Arbeitsplätzen auch regelmäßige Events wie Sommerfeste und Weihnachtsfeiern.
+Entwicklung: Unsere Inhouse-Academy und unser Portfolio aus externen Kooperationspartnern unterstützen Dich in Deiner Weiterentwicklung.
+Gesundheit: Gesundheit ist für uns ein hohes Gut. In der hauseigenen Kantine gibt es jeden Tag eine Auswahl an leckeren und gesunden Gerichten und in unserem voll ausgestatteten Fitnessstudio heißen wir Dich in wöchentlichen Kursen gerne willkommen.
+Mehr geht immer: Der Kindergarten auf unserem CGM-Campus in Koblenz unterstützt unsere Mitarbeitenden dabei, ihren Arbeitsalltag noch flexibler zu gestalten. Wir halten außerdem Corporate Benefits, die Möglichkeit eines Jobrads, BAV u. v. m. für Dich bereit.
+
+
+Vielfalt ist Teil von CGM! Wir freuen uns unabhängig von Behinderung, Geschlecht, Nationalität, ethnischer und sozialer Herkunft, Religion, Alter sowie sexueller Orientierung und Identität auf Deine Bewerbung.
+
+Überzeugt? Bewirb Dich jetzt online mit Deinen aussagekräftigen Bewerbungsunterlagen (inkl. Deiner Zeugnisse, Gehaltsvorstellung und nächstmöglichem Eintrittstermin).
